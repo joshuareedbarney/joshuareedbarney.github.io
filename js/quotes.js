@@ -350,5 +350,6 @@ var quotes = [
     {"quote":"The man who asks a question is a fool for a minute, the man who does not ask is a fool for life.","author":"Confucius"},
     {"quote":"Mockery is, quite often, just very confident ignorance.","author":"Hank Green"},
     {"quote":"There are two things a person should never be angry at, what they can help, and what they cannot","author":"Plato"},
+    {"quote":"We never lose our demons, we only learn to live above them","author":"The Ancient One"},
     {"quote":"Freedom is never voluntarily given by the opressor; it must be demanded by the opressed.","author":"Martin Luther King Jr."}
 ]
